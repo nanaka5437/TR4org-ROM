@@ -14,11 +14,14 @@ attribution.
 | --- | --- |
 | `TR4org-ROM.kicad_pro` | KiCad project settings |
 | `TR4org-ROM.kicad_sch` | ROM schematic |
-| `TR4org-ROM.kicad_pcb` | PCB layout (currently a blank board) |
+| `TR4org-ROM.kicad_pcb` | PCB layout |
 | `lib/TD4.kicad_sym` | Project-local custom symbol library |
 | `sym-lib-table` | Library table using `${KIPRJMOD}`-relative paths |
+| `manufacturing/jlcpcb/gerber/` | Gerber and drill files for fabrication |
+| `manufacturing/jlcpcb/production_files/` | JLCPCB BOM, CPL, and ready-to-upload Gerber archive |
 
-`TR4org-ROM-backups/` and `*.kicad_prl` are local KiCad state and are not
+`TR4org-ROM-backups/`, `*.kicad_prl`, and
+`manufacturing/jlcpcb/project.db` are local KiCad/tool state and are not
 intended for version control.
 
 ## Main-board connection
@@ -32,11 +35,11 @@ TR4org main board.
 Open `TR4org-ROM.kicad_pro` with KiCad 10. The custom `TD4` library resolves
 from `lib/TD4.kicad_sym`; no absolute library paths are required.
 
-## Before fabrication
+## Fabrication data
 
-The PCB file is intentionally blank. Assign or confirm footprints, update the
-PCB from the schematic, place and route components, then run ERC and DRC
-before generating manufacturing files.
+The JLCPCB fabrication package is kept under `manufacturing/jlcpcb/`. Before
+placing an order, regenerate it from the current PCB after running ERC and DRC,
+then review the BOM, CPL, and Gerber archive.
 
 ## License
 

@@ -16,6 +16,7 @@ fp-info-cache
 *.xml
 /gerbers/
 /analysis/
+/manufacturing/jlcpcb/project.db
 
 # Tooling and operating-system files
 __pycache__/

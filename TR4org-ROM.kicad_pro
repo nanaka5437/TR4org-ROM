@@ -690,7 +690,7 @@
         "uuid": "ff4b8f69-b085-459c-8e52-e22ef407a3d4"
       }
     ],
-    "used_designators": "R1-32,J1,#FLG1-3,D1-152,#PWR1-48,C1-4,JP1-16,U1-4",
+    "used_designators": "R1-36,#FLG1-3,J1,#PWR1-52,D1-156,C1-4,JP1-16,U1-4,H1-4",
     "variants": []
   },
   "sheets": [

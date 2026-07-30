@@ -1795,6 +1795,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "TD4:74HC04"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3357,6 +3456,12 @@
 		(uuid "10ec8646-fc10-47ca-996f-978265b57b2e")
 	)
 	(junction
+		(at 114.3 345.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "11c4a037-c682-46cc-a042-6cc928448019")
+	)
+	(junction
 		(at 270.51 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3639,6 +3744,12 @@
 		(uuid "60cc9194-cd4d-4d3d-8284-4c2c26841388")
 	)
 	(junction
+		(at 104.14 342.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "632e7f98-ecc8-4065-ad0d-d7fad67c8757")
+	)
+	(junction
 		(at 120.65 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3667,6 +3778,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6bac5895-263c-415a-8cba-666c96f33cb7")
+	)
+	(junction
+		(at 83.82 337.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6d33859c-9032-40b9-bbaf-11285374f7d2")
+	)
+	(junction
+		(at 93.98 340.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e6e7604-af20-4c0a-bb8f-7fc67704db36")
 	)
 	(junction
 		(at 270.51 241.3)
@@ -4205,7 +4328,7 @@
 		(uuid "37ef1c33-6b10-4b53-a8c6-10489cbeaef5")
 	)
 	(no_connect
-		(at 99.06 347.98)
+		(at 133.35 347.98)
 		(uuid "3c9bf8c6-806b-482e-a76d-bc59b4f55d6c")
 	)
 	(no_connect
@@ -4558,7 +4681,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 355.6) (xy 78.74 355.6)
+			(xy 133.35 355.6) (xy 78.74 355.6)
 		)
 		(stroke
 			(width 0)
@@ -4778,6 +4901,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 391.16) (xy 83.82 393.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19a335a3-a5c4-4921-b50d-7f6a0e1cac3c")
+	)
+	(wire
+		(pts
 			(xy 416.56 260.35) (xy 416.56 240.03)
 		)
 		(stroke
@@ -4878,7 +5011,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 363.22) (xy 78.74 363.22)
+			(xy 133.35 363.22) (xy 78.74 363.22)
 		)
 		(stroke
 			(width 0)
@@ -4895,6 +5028,16 @@
 			(type default)
 		)
 		(uuid "1c7e3a3e-b621-42f4-9dd6-3f05858e844d")
+	)
+	(wire
+		(pts
+			(xy 114.3 345.44) (xy 78.74 345.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c8f989a-2c55-4e0d-801c-8ee33353e53f")
 	)
 	(wire
 		(pts
@@ -5138,7 +5281,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 345.44) (xy 78.74 345.44)
+			(xy 133.35 345.44) (xy 114.3 345.44)
 		)
 		(stroke
 			(width 0)
@@ -5908,6 +6051,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 391.16) (xy 114.3 393.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42791586-3e28-4353-b4c4-73eb15d8342c")
+	)
+	(wire
+		(pts
 			(xy 134.62 251.46) (xy 134.62 252.73)
 		)
 		(stroke
@@ -6138,7 +6291,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 353.06) (xy 78.74 353.06)
+			(xy 133.35 353.06) (xy 78.74 353.06)
 		)
 		(stroke
 			(width 0)
@@ -6578,7 +6731,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 358.14) (xy 78.74 358.14)
+			(xy 133.35 358.14) (xy 78.74 358.14)
 		)
 		(stroke
 			(width 0)
@@ -6838,7 +6991,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 365.76) (xy 78.74 365.76)
+			(xy 133.35 365.76) (xy 78.74 365.76)
 		)
 		(stroke
 			(width 0)
@@ -6898,6 +7051,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 374.65) (xy 93.98 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cc55e81-2494-4066-9b6d-73009e0b8539")
+	)
+	(wire
+		(pts
 			(xy 270.51 142.24) (xy 257.81 142.24)
 		)
 		(stroke
@@ -6945,6 +7108,16 @@
 			(type default)
 		)
 		(uuid "713d2d60-e5f0-4fb6-9749-9b972b49ff3c")
+	)
+	(wire
+		(pts
+			(xy 93.98 382.27) (xy 93.98 383.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7161c970-5110-441c-8fc3-b3d47d60bf38")
 	)
 	(wire
 		(pts
@@ -7035,6 +7208,16 @@
 			(type default)
 		)
 		(uuid "744bcca9-8313-4261-ab57-5804fc66884d")
+	)
+	(wire
+		(pts
+			(xy 83.82 382.27) (xy 83.82 383.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "745563ea-bde9-45db-bd3f-3f7393520b14")
 	)
 	(wire
 		(pts
@@ -7385,6 +7568,16 @@
 			(type default)
 		)
 		(uuid "81e1ff90-6edf-4b21-a6bd-9f247e95afe5")
+	)
+	(wire
+		(pts
+			(xy 83.82 337.82) (xy 78.74 337.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81ea2474-4ac1-41ed-a31e-6e3a86261603")
 	)
 	(wire
 		(pts
@@ -7758,7 +7951,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 360.68) (xy 78.74 360.68)
+			(xy 133.35 360.68) (xy 78.74 360.68)
 		)
 		(stroke
 			(width 0)
@@ -7958,7 +8151,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 370.84) (xy 88.9 370.84)
+			(xy 133.35 370.84) (xy 128.27 370.84)
 		)
 		(stroke
 			(width 0)
@@ -8058,7 +8251,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 337.82) (xy 78.74 337.82)
+			(xy 133.35 337.82) (xy 83.82 337.82)
 		)
 		(stroke
 			(width 0)
@@ -8125,6 +8318,16 @@
 			(type default)
 		)
 		(uuid "9ed6e1a7-f32e-418d-a431-57905d1ee6ef")
+	)
+	(wire
+		(pts
+			(xy 104.14 342.9) (xy 133.35 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9efc620f-27f5-43b3-8539-792206a77d06")
 	)
 	(wire
 		(pts
@@ -8278,6 +8481,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 374.65) (xy 104.14 342.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a41ef371-38ed-434e-a3c1-2f2a2d0e4093")
+	)
+	(wire
+		(pts
 			(xy 134.62 171.45) (xy 134.62 175.26)
 		)
 		(stroke
@@ -8288,7 +8501,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 373.38) (xy 88.9 373.38)
+			(xy 133.35 373.38) (xy 128.27 373.38)
 		)
 		(stroke
 			(width 0)
@@ -8578,7 +8791,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 342.9) (xy 78.74 342.9)
+			(xy 78.74 342.9) (xy 104.14 342.9)
 		)
 		(stroke
 			(width 0)
@@ -8628,7 +8841,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 350.52) (xy 78.74 350.52)
+			(xy 133.35 350.52) (xy 78.74 350.52)
 		)
 		(stroke
 			(width 0)
@@ -8645,6 +8858,16 @@
 			(type default)
 		)
 		(uuid "b0f0c723-7667-4ce9-a157-81b8e482baee")
+	)
+	(wire
+		(pts
+			(xy 83.82 337.82) (xy 83.82 374.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b10df460-8a79-46de-9b19-16b0ad176254")
 	)
 	(wire
 		(pts
@@ -8758,7 +8981,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 340.36) (xy 78.74 340.36)
+			(xy 78.74 340.36) (xy 93.98 340.36)
 		)
 		(stroke
 			(width 0)
@@ -9348,6 +9571,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 382.27) (xy 104.14 383.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca20b0d1-3339-48cc-bc3f-f98bebeea50f")
+	)
+	(wire
+		(pts
 			(xy 109.22 130.81) (xy 120.65 130.81)
 		)
 		(stroke
@@ -9368,6 +9601,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 391.16) (xy 93.98 393.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb8b1b56-d90d-45fd-a124-dbe71e594f54")
+	)
+	(wire
+		(pts
 			(xy 234.95 267.97) (xy 220.98 267.97)
 		)
 		(stroke
@@ -9385,6 +9628,16 @@
 			(type default)
 		)
 		(uuid "cbc20def-ace0-400b-8353-4d161ffbeb6d")
+	)
+	(wire
+		(pts
+			(xy 114.3 382.27) (xy 114.3 383.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc58960d-a078-4107-9ab2-ecd653946509")
 	)
 	(wire
 		(pts
@@ -9808,7 +10061,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 368.3) (xy 78.74 368.3)
+			(xy 133.35 368.3) (xy 78.74 368.3)
 		)
 		(stroke
 			(width 0)
@@ -9968,6 +10221,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 391.16) (xy 104.14 393.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df46f0fa-0d8c-4284-81b4-692e891478c4")
+	)
+	(wire
+		(pts
 			(xy 234.95 186.69) (xy 220.98 186.69)
 		)
 		(stroke
@@ -10025,6 +10288,16 @@
 			(type default)
 		)
 		(uuid "e2825c8a-d625-4731-9503-92d6b2f8e018")
+	)
+	(wire
+		(pts
+			(xy 93.98 340.36) (xy 133.35 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e32a949c-ce56-4cf1-9230-12dd343e77b3")
 	)
 	(wire
 		(pts
@@ -10585,6 +10858,16 @@
 			(type default)
 		)
 		(uuid "fb1f8063-ef15-4ab8-b5ef-c731fa293bc4")
+	)
+	(wire
+		(pts
+			(xy 114.3 345.44) (xy 114.3 374.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbe28f53-1e7d-4652-beab-3f086dab035e")
 	)
 	(wire
 		(pts
@@ -14298,6 +14581,82 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 83.82 393.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0b95f0d4-e74d-4481-a0f9-eb8ea0302670")
+		(property "Reference" "#PWR049"
+			(at 83.82 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 83.82 400.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 393.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 393.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abbb341f-e20f-49fd-aee5-fcf145d8258c")
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 255.27 128.27 180)
 		(unit 1)
@@ -14678,7 +15037,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x15")
-		(at 104.14 355.6 0)
+		(at 138.43 355.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14688,7 +15047,7 @@
 		(dnp no)
 		(uuid "0e4877d9-846c-4983-97df-d10e1bf96f3b")
 		(property "Reference" "J1"
-			(at 104.14 335.28 0)
+			(at 138.43 335.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14698,7 +15057,7 @@
 			)
 		)
 		(property "Value" "EX CONN"
-			(at 104.14 375.92 0)
+			(at 138.43 375.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14708,7 +15067,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical"
-			(at 104.14 355.6 0)
+			(at 138.43 355.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14719,7 +15078,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 355.6 0)
+			(at 138.43 355.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14729,7 +15088,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 104.14 355.6 0)
+			(at 138.43 355.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15327,7 +15686,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 88.9 370.84 0)
+		(at 128.27 370.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15337,7 +15696,7 @@
 		(dnp no)
 		(uuid "11072295-71bd-48cc-af0a-a445e1e897a3")
 		(property "Reference" "#PWR01"
-			(at 88.9 364.49 0)
+			(at 128.27 364.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15348,7 +15707,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 88.9 377.19 0)
+			(at 128.27 377.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15359,7 +15718,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 370.84 0)
+			(at 128.27 370.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15370,7 +15729,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 370.84 0)
+			(at 128.27 370.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15380,7 +15739,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 370.84 0)
+			(at 128.27 370.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17283,6 +17642,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 114.3 378.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "20b51882-ed48-4d06-ac13-e22e749dc3fa")
+		(property "Reference" "R36"
+			(at 119.888 376.936 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1k"
+			(at 116.332 379.476 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 114.3 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 378.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 378.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a704cff6-dbdb-47f0-a5db-e1d9ca4052d8")
+		)
+		(pin "2"
+			(uuid "1583645d-9e93-4fe8-8736-f06dbddf1bc0")
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 255.27 186.69 180)
 		(unit 1)
@@ -17698,6 +18136,82 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 93.98 393.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2589de28-c4a8-4735-8bd7-8fde6acecc62")
+		(property "Reference" "#PWR050"
+			(at 93.98 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 93.98 400.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 393.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 93.98 393.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "242f3d77-4bf0-4cb9-ab16-4186644fd378")
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 105.41 57.15 180)
 		(unit 1)
@@ -17804,6 +18318,82 @@
 			(project "TR4org-ROM"
 				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 114.3 393.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "262e075f-7841-4fc2-ac99-2e39f0b71012")
+		(property "Reference" "#PWR052"
+			(at 114.3 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 114.3 400.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 393.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 393.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee15173f-0144-4564-b886-d3f3fffc79dc")
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -19013,6 +19603,82 @@
 			(project "TR4org-ROM"
 				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
 					(reference "D53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 104.14 393.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "33de8fd4-b2db-4f84-a4f5-a918f330d726")
+		(property "Reference" "#PWR051"
+			(at 104.14 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 400.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 393.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 393.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 393.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd2e50f9-989f-49ea-bde1-51af05cff769")
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -23103,6 +23769,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 325.12 365.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55c94ead-3248-46d2-8097-f79e979cb2c5")
+		(property "Reference" "H4"
+			(at 327.66 364.4899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 327.66 367.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 325.12 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 325.12 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 325.12 365.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 389.89 236.22 0)
 		(unit 1)
@@ -23400,6 +24142,138 @@
 			(project "TR4org-ROM"
 				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
 					(reference "D91")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 104.14 387.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "57dcca9c-32db-410b-bd98-500f4633baff")
+		(property "Reference" "D155"
+			(at 108.458 385.572 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Yellow"
+			(at 109.474 389.636 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 104.14 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 387.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 387.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XL-1608UYC-06"
+			(at 104.14 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C965802"
+			(at 104.14 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XINGLIGHT"
+			(at 104.14 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vf" "2.4V"
+			(at 104.14 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "ADDR07"
+			(at 104.14 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83fb3b4a-3f81-4c96-9063-941ae12ebbd7")
+		)
+		(pin "2"
+			(uuid "a255dc79-99d2-475a-90c1-942b70cbb014")
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "D155")
 					(unit 1)
 				)
 			)
@@ -26141,6 +27015,138 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 83.82 387.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7052e333-10d6-4fad-adff-9d3f54a3d7a5")
+		(property "Reference" "D153"
+			(at 88.138 385.572 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Yellow"
+			(at 89.154 389.636 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 83.82 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 387.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 387.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XL-1608UYC-06"
+			(at 83.82 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C965802"
+			(at 83.82 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XINGLIGHT"
+			(at 83.82 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vf" "2.4V"
+			(at 83.82 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "ADDR07"
+			(at 83.82 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "541b0c60-9d29-456c-8e8a-fd8f4f5b1be0")
+		)
+		(pin "2"
+			(uuid "d24dc3e0-7829-4e15-ac93-104883037b5b")
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "D153")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 134.62 86.36 0)
 		(unit 1)
@@ -28591,7 +29597,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 373.38 0)
+		(at 128.27 373.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28601,7 +29607,7 @@
 		(dnp no)
 		(uuid "8c3250d4-84dd-4893-af62-135b464c27d0")
 		(property "Reference" "#PWR02"
-			(at 88.9 367.03 0)
+			(at 128.27 367.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28612,7 +29618,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 379.73 0)
+			(at 128.27 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28623,7 +29629,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 373.38 0)
+			(at 128.27 373.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28634,7 +29640,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 373.38 0)
+			(at 128.27 373.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28644,7 +29650,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 373.38 0)
+			(at 128.27 373.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28892,6 +29898,82 @@
 			(project "TR4org-ROM"
 				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
 					(reference "D81")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 325.12 359.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "92562d9b-c559-408b-af75-fc55ff97490d")
+		(property "Reference" "H3"
+			(at 327.66 358.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 327.66 360.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 325.12 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 325.12 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 325.12 359.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -29798,6 +30880,85 @@
 			(project "TR4org-ROM"
 				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
 					(reference "D37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 104.14 378.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d375739-98df-4679-8bf0-060cf823584a")
+		(property "Reference" "R35"
+			(at 109.728 376.936 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1k"
+			(at 106.172 379.476 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 104.14 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 378.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 378.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67bec0b4-2ca3-4341-87a6-c3f16553279e")
+		)
+		(pin "2"
+			(uuid "a4ee0766-b44d-4474-ae70-1c0278d35e2e")
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -31636,6 +32797,138 @@
 			(project "TR4org-ROM"
 				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
 					(reference "D24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 93.98 387.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae1e7eb1-ea11-478b-8113-4cc91912dfae")
+		(property "Reference" "D154"
+			(at 98.298 385.572 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Yellow"
+			(at 99.314 389.636 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 93.98 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 387.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 93.98 387.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XL-1608UYC-06"
+			(at 93.98 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C965802"
+			(at 93.98 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XINGLIGHT"
+			(at 93.98 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vf" "2.4V"
+			(at 93.98 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "ADDR07"
+			(at 93.98 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d30b566e-7f99-417f-9b30-3f91b6b30da9")
+		)
+		(pin "2"
+			(uuid "24dd77f8-b98c-4eea-a171-6c03939d79e1")
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "D154")
 					(unit 1)
 				)
 			)
@@ -35910,6 +37203,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 325.12 353.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cefbc113-7918-41db-866f-1f85b590ce4b")
+		(property "Reference" "H2"
+			(at 327.66 351.7899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 327.66 354.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 325.12 353.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 325.12 353.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 325.12 353.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 255.27 62.23 180)
 		(unit 1)
@@ -36351,6 +37720,85 @@
 			(project "TR4org-ROM"
 				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 83.82 378.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d2aa5feb-dc78-4dec-a1d3-ccc339e646e4")
+		(property "Reference" "R33"
+			(at 89.408 376.936 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1k"
+			(at 85.852 379.476 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 83.82 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 378.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 378.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "276877a4-b340-40a0-a73e-bb304ab8db2e")
+		)
+		(pin "2"
+			(uuid "5cc065d4-bc5d-488b-becb-7586bd48f415")
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -38084,6 +39532,138 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 114.3 387.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e3d26338-c44d-4a4b-83c5-f6d4c22bc5ad")
+		(property "Reference" "D156"
+			(at 118.618 385.572 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Yellow"
+			(at 119.634 389.636 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+			(at 114.3 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 387.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 387.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "XL-1608UYC-06"
+			(at 114.3 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C965802"
+			(at 114.3 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XINGLIGHT"
+			(at 114.3 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vf" "2.4V"
+			(at 114.3 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "ADDR07"
+			(at 114.3 387.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "420b52bb-be39-40ef-964d-15aa93081d09")
+		)
+		(pin "2"
+			(uuid "ad3199ae-7b8a-4a17-866b-17ce0b48ccbd")
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "D156")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 284.48 124.46 0)
 		(unit 1)
@@ -39399,6 +40979,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 93.98 378.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee150a3f-c29a-41e5-be90-6aaef01e345b")
+		(property "Reference" "R34"
+			(at 99.568 376.936 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1k"
+			(at 96.012 379.476 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 93.98 378.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 378.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 93.98 378.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ecdb72d-a366-41b3-9eb9-d6b1d0c67f75")
+		)
+		(pin "2"
+			(uuid "95642eef-ce43-40bb-8147-5eeda88e7643")
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 105.41 295.91 180)
 		(unit 1)
@@ -39841,6 +41500,82 @@
 			(project "TR4org-ROM"
 				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
 					(reference "D44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 325.12 346.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f0302672-9c70-45bd-8b5d-2072fcf87933")
+		(property "Reference" "H1"
+			(at 327.66 345.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 327.66 347.9799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 325.12 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 325.12 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 325.12 346.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "TR4org-ROM"
+				(path "/ff4b8f69-b085-459c-8e52-e22ef407a3d4"
+					(reference "H1")
 					(unit 1)
 				)
 			)
